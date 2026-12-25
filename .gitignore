@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+.venv-*/
+
+# uv caches, uv-managed Python, and Python bytecode cache kept inside the repo
+.uv-cache/
+.uv-python/
+.pycache/
+
+# Python fallback cache patterns
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# CADCraft lock files
+.*.cadcraft-lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
